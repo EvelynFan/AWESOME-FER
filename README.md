@@ -55,6 +55,7 @@ Archive Database (UNBC)](https://ieeexplore.ieee.org/document/5771462)
 - [EmoPain Challenge: Pain-related Behavior Analysis @ FG](https://mvrjustid.github.io/EmoPainChallenge2020/)
 
 ## Related Reviews
+- (IEEE Transactions on Affective Computing 26) Weakly Supervised Learning for Facial Affective Behavior Analysis: A Review [[paper](https://doi.org/10.1109/TAFFC.2026.3677128)] [[arXiv](https://arxiv.org/abs/2101.09858)] [[companion bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis)]
 - (IEEE Transactions on Affective Computing 20) Deep Facial Expression Recognition: A Survey [[paper](https://arxiv.org/pdf/1804.08348.pdf)]
 - (ACM Computing Surveys 19) Facial Expression Analysis under Partial Occlusion: A Survey [[paper](https://arxiv.org/pdf/1802.08784.pdf)]
 - (IEEE Transactions on Affective Computing 19) Deep Learning for Human Affect Recognition: Insights and New Developments [[paper](https://ieeexplore.ieee.org/document/8598999)]
